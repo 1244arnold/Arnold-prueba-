@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Perfumery | Designer Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">ELITE PERFUMERY</div>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <span class="close-cart" onclick="toggleCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            </div>
+        <div class="cart-footer">
+            <p>Total: <span id="cart-total">$0</span></p>
+            <button class="checkout-btn">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <header class="hero">
+        <h1>Colección de Diseñador</h1>
+        <p>Fragancias exclusivas seleccionadas para el hombre moderno.</p>
+    </header>
+
+    <main class="container">
+        <div id="perfume-grid" class="grid">
+            </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Elite Perfumery. Diseño de alta gama.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
